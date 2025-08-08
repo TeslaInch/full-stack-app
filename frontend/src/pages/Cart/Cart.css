@@ -24,8 +24,13 @@
     border: none;
 }
 
-.cart-items-item .cross{
+.cart-items-item .cross {
     cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;      /* lock width */
+    height: 24px;     /* lock height */
 }
 
 .cart-bottom{
